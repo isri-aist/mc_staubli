@@ -1,0 +1,7 @@
+if(TARGET staubli)
+  set(ROBOT_MODULE_PARAMS "\"staubli_tx2_60\"")
+  configure_file("${CMAKE_CURRENT_SOURCE_DIR}/loader.in.cpp" "${CMAKE_CURRENT_BINARY_DIR}/mc_staubli/loader.cpp")
+  add_executable(loader_staubli "${CMAKE_CURRENT_BINARY_DIR}/mc_staubli/loader.cpp")
+  target_link_libraries(loader_staubli PUBLIC mc_rtc::mc_rbdyn)
+  add_test(NAME loader_staubli COMMAND loader_staubli "$<TARGET_FILE_DIR:staubli>")
+endif()
