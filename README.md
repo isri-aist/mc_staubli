@@ -1,6 +1,6 @@
 # Staubli robot module for [mc_rtc](https://jrl-umi3218.github.io/mc_rtc/)
 
-This package contains a software representation, or a robot module, of staubli tx2_60 and tx60 robot platform. This robot module is used by [mc_rtc](https://jrl-umi3218.github.io/mc_rtc/) framework to realize control of UR10 robot in simulation or in experiments with real platform.
+This package contains a software representation, or a robot module, of staubli tx2_60 and tx60 robot platform. This robot module is used by [mc_rtc](https://jrl-umi3218.github.io/mc_rtc/) framework to realize control in simulation or in experiments with real platform.
 
 ## Required dependencies
 - [mc_rtc](https://jrl-umi3218.github.io/mc_rtc/)
