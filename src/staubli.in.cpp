@@ -9,14 +9,14 @@ namespace
 {
 
 // This is set by CMake, see CMakeLists.txt
-static const std::string STAUBLI_DESCRIPTION_PATH = "@STAUBLI_TX2_60_DESCRIPTION_PATH@/../../../";
+static const std::string STAUBLI_DESCRIPTION_PATH = "@STAUBLI_TX2_60_DESCRIPTION_PATH@/../";
 
 } // namespace
 
 namespace mc_robots
 {
 
-StaubliRobotModule::StaubliRobotModule(const std::string &name) : mc_rbdyn::RobotModule(STAUBLI_DESCRIPTION_PATH + name + "_description/share/" + name + "_description", name)
+StaubliRobotModule::StaubliRobotModule(const std::string &name) : mc_rbdyn::RobotModule(STAUBLI_DESCRIPTION_PATH + name + "_description/", name)
 {
   // True if the robot has a fixed base, false otherwise
   bool fixed = true;
